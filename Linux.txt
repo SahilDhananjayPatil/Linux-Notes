@@ -1,0 +1,36 @@
+Some Linux Commad:
+
+1.cat abc.txt -> to read the txt file content.
+2.cat -n abc.txt -> to read the txt file content with line numbers.
+3.ncal -> current month ki copy aa jayegi
+4.ncal 2025 -> it give all month of that pertuculat month
+(IMP) 5.MAN(manual pages) -> command: man act (matlab man likhna hai aur jo command ka documentation chahiye wo command likhni hai)
+6.pwd -> it prints the working directory(folder)
+7.ls -> it displays all the list that present in your current directory
+8.cd Desktop -> change directory to desktop
+9.ls -a -> it will show content of directory as well as hiddent files as well
+10.cd .. -> this command is used to get back from current folder
+11.ls -l -> for long format (means it will give in detailed info of file with time,date & size, etc.)
+12.cd / -> it will give root directory.
+13.cd ~ -> agar hame user chahiye(mere case mai user 'sahil'  hai)
+
+* File Management :
+14.mkdir = to create folder.
+15.mkdir action romantic horror = this command make this 3 folder at a time.
+16.mkdir friends/amit = it means it will create the amit folder in friends.
+17.mkdir -p vishal/demo = it means agar vishal folder exitst bhi nahi karto to wo vishal folder create karke uske ander demo folder create karega
+
+
+*Touch Command : used to create the empty file
+1.touch abc.txt = agar file exist nahi karti to ye new file create karega lekin agar file exist karti hai to uss file ka timestamp change karti hai & and we can create any extension file also like html,css,js etc
+2.touch 'a b' = agar hame aise file create karni hai jikse nam mai space hona chahiye to wo hame single quote mai dena hai.
+3.file one.txt = file ko determine karta hai matlab agar file mai kutch content nahi hai to empty aayega aur agar kutch text content hai to uska type aayega jaise ASCII.
+
+
+*Nano text Editor:
+ 		Nano is a simple, easy-to-use text editor that operates within terminal window. if a file is not there, it creates & open it.
+
+
+
+
+
